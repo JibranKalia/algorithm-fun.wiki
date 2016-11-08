@@ -1,9 +1,1 @@
-# Running Shell Scripts 
-
-<http://linuxcommand.org/lc3_wss0010.php>
-
-    #!/bin/bash
-    # My first script
-    echo "Hello World!"
-
-
+Wikis for important stuff I pick around the web. 
