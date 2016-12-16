@@ -1,6 +1,6 @@
-Here how to ignore everything exept one directory "MY_SUPER_DUPER_TEMPLATE_directory" in some directory
+Here how to ignore everything exept one directory "**MY_SUPER_DUPER_TEMPLATE_directory**" in some directory
 
-Structure: /bitrix/templates/MY_SUPER_DUPER_TEMPLATE_directory
+Structure: /bitrix/templates/**MY_SUPER_DUPER_TEMPLATE_directory**
 
     /*
     !/bitrix
